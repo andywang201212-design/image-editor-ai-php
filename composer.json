@@ -1,0 +1,11 @@
+{
+  "name": "andywang201212-design/image-editor-ai",
+  "description": "PHP helper for building natural-language image editing requests for Image Editor AI (https://imageeditor-ai.com/)",
+  "type": "library",
+  "license": "MIT",
+  "homepage": "https://imageeditor-ai.com/",
+  "keywords": ["ai", "image-editor", "photo-editing", "text-guided-editing"],
+  "authors": [{"name": "Image Editor AI", "homepage": "https://imageeditor-ai.com/"}],
+  "require": {"php": ">=7.4"},
+  "autoload": {"psr-4": {"ImageEditorAi\\": "src/"}}
+}
